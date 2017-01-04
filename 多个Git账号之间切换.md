@@ -87,6 +87,7 @@ $ vim xsearch/.git/config
 ```
 
 #### 一个repository，同时push到不同的仓库该如何设置？
+---
 直接更改 xsearch/.git/config 里面的url即可，把里面对应tag下的url增加一个就可以了。例:
 ```
 [remote "GitHub"]
